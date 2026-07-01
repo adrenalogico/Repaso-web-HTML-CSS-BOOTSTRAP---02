@@ -1,0 +1,13 @@
+{
+  "name": "diario-online",
+  "version": "1.0.0",
+  "description": "Diario online local con Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
